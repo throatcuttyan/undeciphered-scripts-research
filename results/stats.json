@@ -1,0 +1,284 @@
+{
+ "linear_a": {
+  "corpus": "Linear A (lineara.xyz GORILA transcription, Unicode signs, per line)",
+  "sequences": 3119,
+  "tokens": 6213,
+  "sign_types": 294,
+  "hapax_types": 107,
+  "mean_seq_len": 1.99,
+  "H1_bits_plugin": 6.3198,
+  "H1_bits_MM": 6.3539,
+  "Hcond_bits_plugin": 4.1609,
+  "Hcond_bits_MM": 4.47,
+  "D_normalised_plugin": 0.3416,
+  "D_shuffle_control": 0.3022,
+  "top10": [
+   [
+    "𐙂",
+    307
+   ],
+   [
+    "𐘾",
+    284
+   ],
+   [
+    "𐙕",
+    274
+   ],
+   [
+    "𐘤",
+    241
+   ],
+   [
+    "𐘇",
+    202
+   ],
+   [
+    "𐘚",
+    191
+   ],
+   [
+    "𐘁",
+    187
+   ],
+   [
+    "𐘱",
+    169
+   ],
+   [
+    "𐘳",
+    165
+   ],
+   [
+    "𐘅",
+    158
+   ]
+  ],
+  "positional_top5": [
+   {
+    "sign": "𐙂",
+    "count": 307,
+    "pct_first": 83.7,
+    "pct_last": 59.0
+   },
+   {
+    "sign": "𐘾",
+    "count": 284,
+    "pct_first": 74.3,
+    "pct_last": 67.6
+   },
+   {
+    "sign": "𐙕",
+    "count": 274,
+    "pct_first": 89.1,
+    "pct_last": 89.8
+   },
+   {
+    "sign": "𐘤",
+    "count": 241,
+    "pct_first": 64.7,
+    "pct_last": 57.3
+   },
+   {
+    "sign": "𐘇",
+    "count": 202,
+    "pct_first": 80.7,
+    "pct_last": 14.4
+   }
+  ],
+  "heldout": {
+   "n_predictions": 587,
+   "unigram_mean_logprob_nats": -4.4231,
+   "bigram_mean_logprob_nats": -4.3149,
+   "bigram_top1_accuracy": 0.1346
+  }
+ },
+ "rongorongo": {
+  "corpus": "Rongorongo (rongopy Barthel codes, base 3-digit code, per line, 13 tablets A-S subset)",
+  "sequences": 229,
+  "tokens": 11739,
+  "sign_types": 568,
+  "hapax_types": 159,
+  "mean_seq_len": 51.26,
+  "H1_bits_plugin": 7.2091,
+  "H1_bits_MM": 7.244,
+  "Hcond_bits_plugin": 4.7177,
+  "Hcond_bits_MM": 5.0599,
+  "D_normalised_plugin": 0.3456,
+  "D_shuffle_control": 0.2769,
+  "top10": [
+   [
+    "001",
+    732
+   ],
+   [
+    "003",
+    426
+   ],
+   [
+    "004",
+    402
+   ],
+   [
+    "002",
+    395
+   ],
+   [
+    "022",
+    294
+   ],
+   [
+    "600",
+    279
+   ],
+   [
+    "200",
+    277
+   ],
+   [
+    "006",
+    263
+   ],
+   [
+    "010",
+    241
+   ],
+   [
+    "005",
+    225
+   ]
+  ],
+  "positional_top5": [
+   {
+    "sign": "001",
+    "count": 732,
+    "pct_first": 1.9,
+    "pct_last": 2.0
+   },
+   {
+    "sign": "003",
+    "count": 426,
+    "pct_first": 0.7,
+    "pct_last": 2.8
+   },
+   {
+    "sign": "004",
+    "count": 402,
+    "pct_first": 0.7,
+    "pct_last": 1.0
+   },
+   {
+    "sign": "002",
+    "count": 395,
+    "pct_first": 3.0,
+    "pct_last": 1.8
+   },
+   {
+    "sign": "022",
+    "count": 294,
+    "pct_first": 3.1,
+    "pct_last": 2.4
+   }
+  ],
+  "heldout": {
+   "n_predictions": 2442,
+   "unigram_mean_logprob_nats": -5.0911,
+   "bigram_mean_logprob_nats": -5.2641,
+   "bigram_top1_accuracy": 0.0848
+  }
+ },
+ "indus_m77": {
+  "corpus": "Indus M77 (Mahadevan 1977 digitisation, per line)",
+  "sequences": 3548,
+  "tokens": 13372,
+  "sign_types": 417,
+  "hapax_types": 112,
+  "mean_seq_len": 3.77,
+  "H1_bits_plugin": 6.6294,
+  "H1_bits_MM": 6.6518,
+  "Hcond_bits_plugin": 3.1831,
+  "Hcond_bits_MM": 3.3598,
+  "D_normalised_plugin": 0.5198,
+  "D_shuffle_control": 0.2877,
+  "top10": [
+   [
+    "M342",
+    1395
+   ],
+   [
+    "M99",
+    649
+   ],
+   [
+    "M59",
+    381
+   ],
+   [
+    "M267",
+    376
+   ],
+   [
+    "M87",
+    365
+   ],
+   [
+    "M176",
+    355
+   ],
+   [
+    "M328",
+    323
+   ],
+   [
+    "M89",
+    314
+   ],
+   [
+    "M67",
+    279
+   ],
+   [
+    "M169",
+    240
+   ]
+  ],
+  "positional_top5": [
+   {
+    "sign": "M342",
+    "count": 1395,
+    "pct_first": 2.7,
+    "pct_last": 70.7
+   },
+   {
+    "sign": "M99",
+    "count": 649,
+    "pct_first": 3.9,
+    "pct_last": 7.2
+   },
+   {
+    "sign": "M59",
+    "count": 381,
+    "pct_first": 18.9,
+    "pct_last": 15.0
+   },
+   {
+    "sign": "M267",
+    "count": 376,
+    "pct_first": 79.8,
+    "pct_last": 6.1
+   },
+   {
+    "sign": "M87",
+    "count": 365,
+    "pct_first": 41.9,
+    "pct_last": 7.7
+   }
+  ],
+  "heldout": {
+   "n_predictions": 1910,
+   "unigram_mean_logprob_nats": -4.4546,
+   "bigram_mean_logprob_nats": -3.3203,
+   "bigram_top1_accuracy": 0.3675
+  }
+ }
+}
